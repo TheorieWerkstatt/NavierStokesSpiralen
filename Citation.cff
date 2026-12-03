@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "Wenn Sie diese Arbeit oder den Code verwenden, zitieren Sie sie bitte wie folgt."
-type: software
+type: Dataset
 title: "Sigmoid-Sättigung und gedämpfte Verdopplungsspiralen – Formale Verifikation & CFD-Benchmark"
 abstract: "Diese Arbeit untersucht die geometrische und analytische Struktur gedämpfter Wachstums- und Wirbelprozesse im Kontext der Navier-Stokes-Gleichungen. Mithilfe des interaktiven Theorembeweisers Lean 4 (Mathlib) werden globale Sigmoid-Symmetrien, strikte Sättigungsschranken zur Vermeidung von Singularitäten (Blow-ups) sowie exakte Skalierungs- und Schnittpunktgesetze logarithmischer Verdopplungs- und Volltaktspiralen formal verifiziert. Ergänzend demonstriert ein RK4-CFD-Benchmark am gestörten 2D Taylor-Green-Vortex die praktische Stabilisierungswirkung bei kritischen Zeitschritten."
 authors:
