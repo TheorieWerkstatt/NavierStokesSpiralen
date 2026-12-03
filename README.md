@@ -1,2 +1,44 @@
-# NavierStokesSpiralen
-Maschinengeprüfte Beweise in Lean 4 (Mathlib) zu Sigmoid-Sättigung und logarithmischen Verdopplungsspiralen. Formalisiert analytische Sättigungsgrenzen zur Blow-up-Vermeidung sowie radiale Wachstumsgesetze (Halb-/Volltakt-Spiralen) als Grundlagenmodell für gedämpfte Strömungssysteme im Navier-Stokes-Kontext.
+# Sigmoid-Sättigung und gedämpfte Verdopplungsspiralen
+*(Sigmoid Saturation and Damped Doubling Spirals – Formal Verification)*
+
+## Abstract (Deutsch)
+
+Diese Arbeit untersucht die geometrische und analytische Struktur gedämpfter Wachstums- und Wirbelprozesse im Kontext der Navier-Stokes-Gleichungen. Mithilfe des interaktiven Theorembeweisers Lean 4 (Mathlib) werden globale Sigmoid-Symmetrien, strikte Sättigungsschranken zur Vermeidung von Singularitäten (Blow-ups) sowie exakte Skalierungs- und Schnittpunktgesetze logarithmischer Verdopplungs- und Volltaktspiralen formal verifiziert.
+
+## Abstract (English)
+
+This work investigates the geometric and analytical structure of damped growth and vortex processes in the context of the Navier-Stokes equations. Using the interactive theorem prover Lean 4 (Mathlib), global sigmoid symmetries, strict saturation bounds preventing singularities (blow-ups), and exact scaling and intersection laws of logarithmic doubling and full-cycle spirals are formally verified.
+
+## Formale Verifikation (Lean 4)
+
+Die Datei [`NavierStokesSpiralen.lean`](NavierStokesSpiralen.lean) enthält den vollständigen maschinengestützten Beweis aller 8 Hauptsätze in **Lean 4** und **Mathlib**:
+
+1. **Globale Sigmoid-Symmetrie:** Gegenläufige Energie-Kurven ergänzen sich exakt zu $f(x) + g(x) = 1$.
+2. **Gemeinsamer Wendepunkt:** Nachweis des linearen Gleichgewichts im Zentrum $(0, 0{,}5)$.
+3. **Natürliche Sättigung (Kein Blow-up):** Strikte Beschränkung der Energieaufnahme auf das offene Intervall $(0, 1)$.
+4. **Exakte Quadratverdopplung:** Energie-Skalierung über die Seitenlänge $a \cdot \sqrt{2}$.
+5. **Halbtakt-Spirale ($180^\circ = \pi$):** Kontrollierte Verdopplung der Quadratfläche nach einer halben Umdrehung.
+6. **Volltakt-Spirale ($360^\circ$):** Herleitung des Kepler-Faktors $\sqrt{\Phi}$ nach einer vollen Umdrehung.
+7. **Schnittpunkt-Theorem:** Exakte Bestimmung des Winkels $\varphi_{\text{Treffer}}$, an dem die Volltakt-Spirale die Würfelverdopplung ($r^3 = 2$) schneidet.
+8. **Universelle Ableitung nach außen:** Strenges Wachstum des Spiralradius für alle Steigungswinkel $\alpha \in (0, \pi/2)$ und Ausschluss von $r = 0$.
+
+## Numerische Verifikation & Visualisierung (Python)
+
+Das begleitende Skript [`verifikation_spiralen.py`](verifikation_spiralen.py) prüft die in Lean 4 bewiesenen Sätze numerisch und erzeugt eine hochauflösende Übersichtsgrafik (`navier_stokes_spiralen.png`) der Sigmoid-Sättigung sowie der Spiral-Schnittpunkte.
+
+```bash
+pip install numpy matplotlib
+python3 verifikation_spiralen.py
+```
+
+## Zitierung (Citation)
+
+Wenn Sie diese Arbeit oder den begleitenden Code in Ihrer Forschung verwenden, nutzen Sie bitte den Button **„Cite this repository“** in der rechten Seitenleiste oder zitieren Sie das Werk wie folgt:
+
+> Duraku, Arton (2026). *Sigmoid-Sättigung und gedämpfte Verdopplungsspiralen – Formale Verifikation* (Version v1.0.0). GitHub / Zenodo.
+
+## Lizenz (License)
+
+Copyright (c) 2026 Arton Duraku
+
+Dieses Werk (inklusive Texte, Grafiken, Lean-4-Beweise und Python-Code) ist lizenziert unter einer [Creative Commons Namensnennung - Nicht-kommerziell 4.0 International Lizenz (CC BY-NC 4.0)](https://creativecommons.org). Eine kommerzielle Nutzung ist ohne ausdrückliche Genehmigung des Urhebers untersagt.
