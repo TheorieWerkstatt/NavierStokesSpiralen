@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Wenn Sie diese Arbeit oder den Code verwenden, zitieren Sie sie bitte wie folgt."
+type: dataset
+title: "Sigmoid-Sättigung und gedämpfte Verdopplungsspiralen – Formale Verifikation"
+abstract: "Diese Arbeit untersucht die geometrische und analytische Struktur gedämpfter Wachstums- und Wirbelprozesse im Kontext der Navier-Stokes-Gleichungen. Mithilfe des interaktiven Theorembeweisers Lean 4 (Mathlib) werden globale Sigmoid-Symmetrien, strikte Sättigungsschranken zur Vermeidung von Singularitäten (Blow-ups) sowie exakte Skalierungs- und Schnittpunktgesetze logarithmischer Verdopplungs- und Volltaktspiralen formal verifiziert."
+authors:
+  - family-names: "Duraku"
+    given-names: "Arton"
+    orcid: "https://orcid.org/0009-0005-8245-2848"
+version: "1.0.0"
+date-released: 2026-12-03
+license: CC-BY-NC-4.0
+repository-code: "https://github.com"
+keywords:
+  - "Navier-Stokes"
+  - "Sigmoid-Sättigung"
+  - "Logarithmische Spirale"
+  - "Lean 4"
+  - "Formale Verifikation"
