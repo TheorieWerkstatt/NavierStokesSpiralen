@@ -1,14 +1,15 @@
 cff-version: 1.2.0
 message: "Wenn Sie diese Arbeit oder den Code verwenden, zitieren Sie sie bitte wie folgt."
-type: dataset
-title: "Sigmoid-Sättigung und gedämpfte Verdopplungsspiralen – Formale Verifikation"
-abstract: "Diese Arbeit untersucht die geometrische und analytische Struktur gedämpfter Wachstums- und Wirbelprozesse im Kontext der Navier-Stokes-Gleichungen. Mithilfe des interaktiven Theorembeweisers Lean 4 (Mathlib) werden globale Sigmoid-Symmetrien, strikte Sättigungsschranken zur Vermeidung von Singularitäten (Blow-ups) sowie exakte Skalierungs- und Schnittpunktgesetze logarithmischer Verdopplungs- und Volltaktspiralen formal verifiziert."
+type: software
+title: "Sigmoid-Sättigung und gedämpfte Verdopplungsspiralen – Formale Verifikation & CFD-Benchmark"
+abstract: "Diese Arbeit untersucht die geometrische und analytische Struktur gedämpfter Wachstums- und Wirbelprozesse im Kontext der Navier-Stokes-Gleichungen. Mithilfe des interaktiven Theorembeweisers Lean 4 (Mathlib) werden globale Sigmoid-Symmetrien, strikte Sättigungsschranken zur Vermeidung von Singularitäten (Blow-ups) sowie exakte Skalierungs- und Schnittpunktgesetze logarithmischer Verdopplungs- und Volltaktspiralen formal verifiziert. Ergänzend demonstriert ein RK4-CFD-Benchmark am gestörten 2D Taylor-Green-Vortex die praktische Stabilisierungswirkung bei kritischen Zeitschritten."
 authors:
   - family-names: "Duraku"
     given-names: "Arton"
     orcid: "https://orcid.org/0009-0005-8245-2848"
-version: "1.0.0"
+version: "v1.0.2"
 date-released: 2026-12-03
+doi: "10.5281/zenodo.24767389"
 license: CC-BY-NC-4.0
 repository-code: "https://github.com"
 keywords:
@@ -17,3 +18,4 @@ keywords:
   - "Logarithmische Spirale"
   - "Lean 4"
   - "Formale Verifikation"
+  - "CFD-Benchmark"
